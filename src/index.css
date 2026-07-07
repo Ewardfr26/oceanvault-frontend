@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-abyssal: #0B192C;
+  --color-ocean: #1E3E62;
+  --color-seafoam: #00D2C4;
+  --color-sand: #F1F6F9;
+  --color-coral: #FF6584;
+}
+
+/* Fondo del océano profundo para toda la app */
+body {
+  background-color: var(--color-abyssal);
+  color: var(--color-sand);
+}
